@@ -72,18 +72,4 @@ A **Long Short-Term Memory (LSTM)** neural network is used to learn the implicit
 
 ---
 
-## Project Structure
 
-```text
-population-lstm/
-│
-├── data/
-│   ├── raw/                # Original demographic datasets (Excel / CSV)
-│   └── processed/          # Cleaned and quarterly-aligned datasets
-│
-├── notebooks/
-│   ├── 01_data_prep.ipynb  # Data preprocessing and frequency alignment
-│   ├── 02_explore.ipynb    # Exploratory analysis and visualization
-│   └── 03_lstm_model.ipynb # LSTM model training and evaluation
-│
-├── README.md
